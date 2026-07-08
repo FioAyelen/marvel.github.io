@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+
+      <img src="marvel.jpg" alt="Logo de Marvel">
+
+        <h1>Marvel</h1>
+
+    <nav>
+        <ul>
+        
+            <li><a href="avengers.html">Avengers</a></li>
+        </ul>
+    </nav>
+
+        <p class="fondo"><em>No se trata de cuanto hemos perdido. Se trata de cuanto nos queda...</em></p>
+      
+    
+    </header>
+
+    <section class="comics">
+
+    <h2>Los Avengers originales del MCU</h2>
+
+    <div class="galeria">
+
+        <div class="comic1">
+            <img src="Iron-Man.jpg" alt="Iron-Man">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Iron-Man (Tony Stark)</h3>
+                <p>
+                    Tony Stark es un brillante ingeniero, inventor y empresario,
+                    heredero de Stark Industries. Tras ser secuestrado por un grupo
+                    terrorista, construye una armadura para escapar y comprende el
+                    daño que habían causado sus armas. A partir de ese momento decide
+                    utilizar su inteligencia, su fortuna y su tecnología para proteger 
+                    al mundo como Iron Man. Gracias a su liderazgo, ingenio y valentía, 
+                    se convierte en uno de los fundadores y principales líderes de los 
+                    Vengadores.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic1">
+            <img src="CapAmerica.jpg" alt="Capitan America">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Capitan America (Steve Rogers)</h3>
+                <p>
+                    Steve Rogers era un joven de gran corazón que deseaba 
+                    servir a su país durante la Segunda Guerra Mundial. Después 
+                    de recibir el Suero del Súper Soldado, obtiene fuerza, 
+                    velocidad y resistencia sobrehumanas, convirtiéndose en el 
+                    Capitán América. Tras permanecer congelado durante casi 70 años, 
+                    despierta en el mundo moderno y lidera a los Vengadores con 
+                    valores como la honestidad, la justicia y el trabajo en equipo.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic1">
+            <img src="Thor.jpg" alt="Thor">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Thor</h3>
+                <p>
+                    Thor es el poderoso dios del trueno y príncipe de Asgard. 
+                    Inicialmente es impulsivo y orgulloso, pero aprende importantes 
+                    lecciones sobre la humildad, el sacrificio y la responsabilidad. 
+                    Con el poder de su martillo Mjolnir y, posteriormente, del hacha 
+                    Stormbreaker, protege tanto a su reino como a la Tierra de enemigos 
+                    que amenazan el universo, convirtiéndose en uno de los héroes más 
+                    fuertes de los Vengadores.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic1">
+            <img src="BlackWidow.jpg" alt="Black Widow">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Black widow (Natasha Romanoff)</h3>
+                <p>
+                    Natasha Romanoff fue entrenada desde muy joven en la Habitación 
+                    Roja, donde se convirtió en una de las mejores espías y combatientes 
+                    del mundo. Tras dejar atrás ese pasado, trabaja para S.H.I.E.L.D. y más 
+                    tarde se une a los Vengadores. Aunque no posee superpoderes, destaca por 
+                    su inteligencia, habilidades de combate, estrategia y valentía, siendo 
+                    una pieza clave en numerosas misiones del equipo.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic1">
+            <img src="Hawkeye.jpg" alt="Hawkeye">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Hawkeye (Clint Barton)</h3>
+                <p>
+                   Clint Barton es un agente de S.H.I.E.L.D. reconocido 
+                   como uno de los mejores arqueros del mundo. Su increíble precisión con 
+                   el arco, junto con su entrenamiento en combate y su capacidad para mantener 
+                   la calma en situaciones difíciles, lo convierten en un héroe muy valioso. 
+                    pesar de no tener habilidades sobrehumanas, demuestra constantemente que el 
+                    coraje, la disciplina y el trabajo en equipo son tan importantes como cualquier 
+                    poder.
+                </p>
+            </div>
+        </div>
+
+        
+        <div class="comic1">
+            <img src="Hulk.jpg" alt="Hulk">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Hulk (Bruce Banner)</h3>
+                <p>
+                   Bruce Banner es un científico especializado en radiación gamma que, tras un accidente 
+                   durante un experimento, adquiere la capacidad de transformarse en Hulk cuando siente 
+                   emociones intensas. Aunque al principio lucha por controlar esa transformación, con el 
+                   tiempo aprende a equilibrar su inteligencia con la fuerza de Hulk. Gracias a ello, se 
+                   convierte en un miembro indispensable de los Vengadores por su gran poder y 
+                   conocimientos científicos.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <footer>
+        <p>© Fiorella Caldarera</p>
+        <p>© Jheymi Ocampos</p>
+    </footer>
+    
+    <script>
+        function mostrar(boton){
+
+            let comic = boton.parentElement;
+            let sinopsis = comic.querySelector(".sinopsis");
+
+            if(getComputedStyle(sinopsis).display === "none"){
+
+                sinopsis.style.display = "block";
+                boton.innerHTML = "Ver menos";
+
+            }else{
+
+                sinopsis.style.display = "none";
+                boton.innerHTML = "Ver más";
+
+            }
+
+        }
+    </script>
+</body>
+</html>

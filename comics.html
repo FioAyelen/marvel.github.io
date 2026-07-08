@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+
+      <img src="marvel.jpg" alt="Logo de Marvel">
+
+        <h1>Marvel</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="comics.html">Cómics</a></li>
+            <li><a href="series.html">Series</a></li>
+            <li><a href="peliculas.html">Películas</a></li>
+            <li><a href="avengers.html">Avengers</a></li>
+        </ul>
+    </nav>
+
+        <p><em>Un universo lleno de héroes, villanos y aventuras que han marcado generaciones.</em></p>
+      
+    
+    </header>
+
+
+    <section class="comics">
+
+    <h2>Los 5 Mejores Comics de Marvel</h2>
+
+    <div class="galeria">
+
+        <div class="comic">
+            <img src="civilwar.webp" alt="Civil War">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Civil War</h3>
+                <p>
+                    Tras una tragedia provocada por superhéroes, el gobierno obliga
+                    a todos los héroes a registrarse. Iron Man y Capitán América
+                    lideran bandos opuestos en una guerra que cambiará para siempre
+                    el Universo Marvel.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="infinitygauntlet.jpg" alt="Infinity Gauntlet">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Infinity Gauntlet</h3>
+                <p>
+                    Thanos reúne las seis Gemas del Infinito y obtiene poder absoluto.
+                    Después de eliminar a la mitad del universo, los héroes luchan
+                    juntos para detenerlo.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="spidermanblue.jpg" alt="Spider-Man Blue">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Spider-Man: Blue</h3>
+                <p>
+                    Peter Parker recuerda su historia de amor con Gwen Stacy,
+                    reflexionando sobre la pérdida, la responsabilidad y el paso del
+                    tiempo en una de las historias más emotivas del personaje.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="oldmanlogan.jpg" alt="Old Man Logan">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Old Man Logan</h3>
+                <p>
+                    En un futuro donde los villanos vencieron, un anciano Wolverine
+                    emprende un viaje que lo obliga a volver a luchar por la esperanza
+                    del mundo.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="marvels.jpg" alt="Marvels">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Marvels</h3>
+                <p>
+                    Un fotógrafo observa el nacimiento de los superhéroes desde la
+                    perspectiva de una persona común, mostrando cómo cambió el mundo
+                    con la llegada de los héroes.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    
+    <footer>
+    <p>© Fiorella Caldarera</p>
+    <p>© Jheymi Ocampos</p>
+</footer>
+    
+<script>
+function mostrar(boton){
+
+    let comic = boton.parentElement;
+    let sinopsis = comic.querySelector(".sinopsis");
+
+    if(getComputedStyle(sinopsis).display === "none"){
+
+        sinopsis.style.display = "block";
+        boton.innerHTML = "Ver menos";
+
+    }else{
+
+        sinopsis.style.display = "none";
+        boton.innerHTML = "Ver más";
+
+    }
+
+}
+</script>
+</body>
+</html>

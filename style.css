@@ -1,0 +1,447 @@
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000;
+    color: white;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid white;
+}
+
+header img{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 0px;
+    margin-left: -1150px;
+    margin-top: -25px;
+}
+
+header h1{
+    font-size: 70px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: -84px;
+    background-color: #e62429;
+}
+
+header p{
+    color: #fff;
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: #000 0px 0px 10px ;
+    padding: 100px;
+    background-image:url("fondo.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+
+/* ==========================
+   MENÚ
+========================== */
+
+
+nav{
+    background-color: #000;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li a{
+    margin-top: -35px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    
+    color: #e62429;
+}
+
+
+/* ==========================
+   CONTENIDO PRINCIPAL
+========================== */
+
+
+/* CONTENEDOR PRINCIPAL */
+.contenido-principal{
+    display: flex;
+    width: 95%;
+    margin: 30px auto;
+    gap: 20px;
+}
+
+/* MAIN - 70% */
+main{
+    width: 60%;
+}
+main p{
+    text-align: justify;
+}
+
+/* ASIDE - 30% A LA DERECHA */
+aside{
+    width: 40%;
+    background-color: #1a1a1a;
+    padding: 20px;
+    border: 2px solid #e62429;
+    border-radius: 10px;
+    height: fit-content;
+     text-align: justify;
+}
+
+aside a{
+    color: white;
+}
+aside a:hover{
+    color: #e62429;
+}
+aside img{
+    width: 300px;
+    height: 200px;
+    margin: 20px;
+}
+
+/*Contenido de la pagina Avengers*/
+.contenidoAvengers{
+    display: flex;
+    width: 95%;
+    margin: 30px auto;
+    gap: 20px;
+}
+
+/* MAIN - 70% */
+.contenidoAvengers main{
+    width: 50%;
+}
+.contenidoAvengers main p{
+    text-align: justify;
+}
+
+/* ASIDE - 30% A LA DERECHA */
+.contenidoAvengers aside{
+    width: 50%;
+    background-color: #1a1a1a;
+    padding: 20px;
+    border: 2px solid #e62429;
+    border-radius: 10px;
+    height: fit-content;
+     text-align: justify;
+}
+
+.contenidoAvengers aside a{
+    color: white;
+}
+.contenidoAvengers aside a:hover{
+    color: #e62429;
+}
+.contenidoAvengers aside img{
+    width: 300px;
+    height: 200px;
+    margin: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .contenido-principal{
+        flex-direction: column;
+    }
+
+    main,
+    aside{
+        width: 100%;
+    }
+
+}
+
+footer p{
+    text-align: left;
+    color: #757575;
+}
+
+
+.galeria{
+    padding-top: 30px;
+    margin-bottom: 3px solid #fff;
+    
+}
+
+.galerialink{
+    border-bottom: 2px solid #fff;
+    padding-top: 30px;
+    margin-bottom: 3px solid #fff;
+}
+
+.fondo{
+     color: #fff;
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: #000 0px 0px 10px ;
+    padding: 120px;
+    background-image:url("marvel1.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+
+/* ==========================
+   TARJETAS
+========================== */
+
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tarjeta{
+    width: 300px;
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+.tarjeta:hover{
+    transform: scale(1.05);
+}
+
+.tarjeta img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.tarjeta h3{
+    text-align: center;
+    color: #e62429;
+    padding: 15px;
+}
+
+.tarjeta p{
+    padding: 0 15px 20px;
+    text-align: center;
+}
+
+/*cajas*/
+
+.comics{
+
+    width:90%;
+    margin:auto;
+    text-align:center;
+    padding:40px 0;
+
+}
+
+.comics h2{
+
+    color:#fff;
+    font-size:40px;
+    margin-bottom:40px;
+
+}
+
+.galeria{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    align-items: flex-start; 
+
+}
+
+.comic{
+
+    width:180px;
+    border:4px solid #e62429;
+    border-radius:15px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.4s;
+    background:#1f1f1f;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+
+}
+
+.comic:hover{
+
+    transform:scale(1.05);
+
+}
+
+.comic img{
+
+    width:100%;
+    height:260px;
+    object-fit:cover;
+
+}
+
+.sinopsis{
+
+    display:none;
+    padding:15px;
+    background:#1f1f1f;
+    animation:aparecer .4s;
+
+}
+
+.sinopsis h3{
+
+    color:#fff;
+    margin-bottom:10px;
+
+}
+
+.sinopsis p{
+
+    text-align:justify;
+
+    color:#fff;
+
+}
+
+.comic1{
+
+    width:290px;
+    border:4px solid #e62429;
+    border-radius:15px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.4s;
+    background:#1f1f1f;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+
+}
+
+.comic1:hover{
+
+    transform:scale(1.05);
+
+}
+
+.comic1 img{
+
+    width:100%;
+    height:260px;
+    object-fit:cover;
+
+}
+
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(-15px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .comic{
+
+        width:90%;
+
+    }
+
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+button,
+.boton{
+   
+   
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+   
+    background:#1f1f1f;
+    color:white;
+}
+
+
+button:hover,
+.boton:hover{
+
+    color: #e62429;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-top: 5px solid #e62429;
+    margin-top: 40px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header h1{
+        font-size: 35px;
+    }
+
+    section h2{
+        font-size: 28px;
+    }
+
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+
+      <img src="marvel.jpg" alt="Logo de Marvel">
+
+        <h1>Marvel</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="comics.html">Cómics</a></li>
+            <li><a href="series.html">Series</a></li>
+            <li><a href="peliculas.html">Películas</a></li>
+            <li><a href="avengers.html">Avengers</a></li>
+        </ul>
+    </nav>
+
+        <p><em>Un universo lleno de héroes, villanos y aventuras que han marcado generaciones.</em></p>
+      
+    
+    </header>
+<section class="comics">
+
+    <h2>Las 5 Mejores Peliculas de Marvel</h2>
+
+    <div class="galeria">
+
+        <div class="comic">
+            <img src="ironman.jpg" alt="Iron man">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Iron Man</h3>
+                <p>
+
+                Tony Stark, un brillante multimillonario y fabricante de armas, 
+                es secuestrado por un grupo terrorista. Durante su cautiverio construye
+                 una poderosa armadura para escapar y, al regresar a casa,
+                  decide utilizar su tecnología para proteger al mundo como Iron Man.
+                   Esta película marca el inicio del Universo Cinematográfico de Marvel.
+
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="marvelp.jpg" alt="The Avengers">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>The Avengers</h3>
+                <p>
+                Cuando el dios Loki amenaza con conquistar la Tierra utilizando
+                un poderoso artefacto, Nick Fury reúne a los héroes más poderosos
+                del planeta: Iron Man, Capitán América, Thor, Hulk, Black Widow y Hawkeye.
+                Juntos deberán aprender a trabajar como un equipo para salvar al mundo.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="civilwar.jpg" alt="Civil War">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Captain America: Civil War</h3>
+                <p>
+                    Tras varios incidentes que causan grandes daños, los gobiernos
+                     del mundo buscan controlar las actividades de los superhéroes.
+                      Esto divide a los Vengadores en dos bandos: 
+                      uno liderado por Capitán América y otro por Iron Man, 
+                      desencadenando un conflicto que pondrá a prueba su amistad.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="pantera.jpg" alt="Black Panther">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Black Panther</h3>
+                <p>
+                    Después de la muerte de su padre, T'Challa regresa al reino de Wakanda
+                    para asumir el trono y convertirse en Black Panther. 
+                    Sin embargo, un antiguo enemigo desafía su derecho a gobernar, 
+                    obligándolo a luchar por el futuro de su nación y de su pueblo.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="endgame.jpg" alt="Endgame">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Avengers: Endgame</h3>
+                <p>
+                Luego de que Thanos eliminara a la mitad de la población del universo, 
+                los Vengadores supervivientes planean una última misión para revertir 
+                la tragedia. En una batalla épica, deberán arriesgarlo todo para 
+                restaurar la esperanza y salvar a la humanidad.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    
+    <footer>
+    <p>© Fiorella Caldarera</p>
+    <p>© Jheymi Ocampos</p>
+</footer>
+    
+    <script>
+        function mostrar(boton){
+
+            let comic = boton.parentElement;
+            let sinopsis = comic.querySelector(".sinopsis");
+
+            if(getComputedStyle(sinopsis).display === "none"){
+
+                sinopsis.style.display = "block";
+                boton.innerHTML = "Ver menos";
+
+            }else{
+
+                sinopsis.style.display = "none";
+                boton.innerHTML = "Ver más";
+
+            }
+
+        }
+    </script>
+</body>
+</html>

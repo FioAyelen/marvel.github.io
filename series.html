@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+
+      <img src="marvel.jpg" alt="Logo de Marvel">
+
+        <h1>Marvel</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="comics.html">Cómics</a></li>
+            <li><a href="series.html">Series</a></li>
+            <li><a href="peliculas.html">Películas</a></li>
+            <li><a href="avengers.html">Avengers</a></li>
+        </ul>
+    </nav>
+
+        <p><em>Un universo lleno de héroes, villanos y aventuras que han marcado generaciones.</em></p>
+
+      
+    
+    </header>
+
+      <section class="comics">
+
+    <h2>Las 5 Mejores Series de Marvel</h2>
+
+    <div class="galeria">
+
+        <div class="comic">
+            <img src="loki.jpg" alt="Loki">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Loki</h3>
+                <p>
+                    Después de escapar con el Teseracto durante los eventos 
+                    de Avengers: Endgame, Loki es capturado por la Autoridad de Variación
+                    Temporal (TVA), una organización que protege la línea temporal. Allí deberá
+                    enfrentarse a versiones alternativas de sí mismo y descubrir una amenaza que
+                    pone en peligro todo el multiverso.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="daredevil.jpg" alt="Daredevil">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Daredevil</h3>
+                <p>
+                    Matt Murdock, un abogado ciego que posee sentidos 
+                    extraordinariamente desarrollados, protege las calles de Hell's
+                    Kitchen como Daredevil. Mientras lucha contra el crimen durante la 
+                    noche, también enfrenta complejos casos legales durante el día.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="wandavision.jpg" alt="WandaVision">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>WandaVision</h3>
+                <p>
+                    Wanda Maximoff y Vision parecen vivir una vida perfecta inspirada en
+                    diferentes décadas de las comedias de televisión. Sin embargo, poco a poco
+                    descubren que su realidad no es tan perfecta como parece y que un profundo 
+                    dolor se esconde detrás de ella.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="moonknight.jpg" alt="Moon Knight">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>Moon Knight</h3>
+                <p>
+                    Steven Grant descubre que comparte su cuerpo con 
+                    Marc Spector, un mercenario elegido por el dios egipcio Khonshu.
+                    Ambos deberán aprender a convivir mientras enfrentan una antigua 
+                    amenaza relacionada con la mitología egipcia.
+                </p>
+            </div>
+        </div>
+
+        <div class="comic">
+            <img src="falcon.jpg" alt="The Falcon and the Winter Soldier">
+              <button class="btn-ver" onclick="mostrar(this)">
+        Ver más
+    </button>
+            <div class="sinopsis">
+                <h3>The Falcon and the winter Soldier</h3>
+                <p>
+                    Tras la retirada del Capitán América, Sam Wilson y Bucky Barnes
+                    unen fuerzas para enfrentar nuevas amenazas internacionales mientras Sam 
+                    decide si está preparado para asumir el legado del escudo.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    
+    <footer>
+    <p>© Fiorella Caldarera</p>
+    <p>© Jheymi Ocampos</p>
+</footer>
+
+    <script>
+        function mostrar(boton){
+
+            let comic = boton.parentElement;
+            let sinopsis = comic.querySelector(".sinopsis");
+
+            if(getComputedStyle(sinopsis).display === "none"){
+
+                sinopsis.style.display = "block";
+                boton.innerHTML = "Ver menos";
+
+            }else{
+
+                sinopsis.style.display = "none";
+                boton.innerHTML = "Ver más";
+
+            }
+
+        }
+    </script>
+</body>
+</html>
